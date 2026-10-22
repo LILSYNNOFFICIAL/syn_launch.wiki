@@ -12,6 +12,7 @@ SYN_LAUNCH is a mobile-first Termux catalog, installer, and device/runtime diagn
 - [Compatibility and verification model](Compatibility-and-Verification)
 - [Catalog and tool lifecycle](Catalog-and-Tool-Lifecycle)
 - [Security and responsible use](Security-and-Responsible-Use)
+- [Critical PHP security update (2026-10-21)](PHP-Security-Update-2026-10-21)
 - [Troubleshooting](Troubleshooting)
 - [Development and contributing](Development-and-Contributing)
 - [Platform roadmap](https://github.com/LILSYNNOFFICIAL/syn_launch/blob/main/PLATFORM_ROADMAP.md)
